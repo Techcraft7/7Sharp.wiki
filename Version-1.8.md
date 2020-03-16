@@ -4,7 +4,7 @@ The whole program was rewritten, all of the syntax was changed.
 
 ## NEW SYNTAX
 
-Semicolons!
+### Semicolons!
 ```
              |
              V
@@ -25,13 +25,16 @@ sayHello("7Sharp");
 
 ### Loops
 
-Loop loop
+#### Loop loop
+
 ```
 loop (<number>) {
     //do something <number> times
 }
 ```
-While loop
+
+#### While loop
+
 ```
 while (<condition>) {
     //do something while <condition> is true
@@ -57,9 +60,9 @@ if (1 + myvar == 2) {
     //do another thing
 }
 ```
-Break/Continue
+#### Break/Continue
 
-Continue
+##### Continue
 ```
 loop (10) {
    if (getLoopIndex() == 5) {
@@ -68,7 +71,7 @@ loop (10) {
    write(getLoopIndex());
 }
 ```
-Break
+##### Break
 
 ```
 a = 0;
