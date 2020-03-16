@@ -73,6 +73,18 @@ See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecol
 - `fgColor(Color)`
 - `bgColor(Color)`
 
+#### Example to view every color option!
+
+```
+loop (16) {
+    bgColor(getLoopIndex());
+    loop (16) {
+        write("Colorful!");
+        fgColor(getLoopIndex());
+    }
+}
+```
+
 ### Built in functions
 - `write(string);` Print text
 - `read(string);` Get input
