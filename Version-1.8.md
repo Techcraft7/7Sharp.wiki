@@ -10,7 +10,21 @@ Semicolons!
              V
 write("hey!");
 ```
+### Functions
+
+```
+function sayHello(name) {
+    write("Hello, " + name + "!");
+}
+sayHello("7Sharp");
+```
+
+#### Output
+
+> Hello, 7Sharp!
+
 ### Loops
+
 Loop loop
 ```
 loop (<number>) {
