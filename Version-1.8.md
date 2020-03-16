@@ -66,3 +66,16 @@ while (a < 10) {
    a++;
 }
 ```
+### COLORS!
+
+See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=netframework-4.8) for colors (works with numbers too!)
+
+- `fgColor(Color)`
+- `bgColor(Color)`
+
+### Built in functions
+- `write(string);` Print text
+- `read(string);` Get input
+- `getLoopIndex();` Get index of loop
+- `fgColor(ConsoleColor);` Set text color
+- `bgColor(ConsoleColor);` Set background color
