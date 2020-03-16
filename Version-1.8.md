@@ -79,3 +79,19 @@ See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecol
 - `getLoopIndex();` Get index of loop
 - `fgColor(ConsoleColor);` Set text color
 - `bgColor(ConsoleColor);` Set background color
+
+## Shell
+
+7Sharp opens to a shell that can be used to edit, save, and load 7Sharp files, as well as a few other things.
+It looks like:
+
+> 7Sharp> 
+
+### Shell commands
+
+- `run` run code
+- `edit` edit code (opens editor)
+- `load <path>` load file at `<path>` into the editor
+- `save <path>` save code in editor to `<path>`
+- `clear` clear the screen
+- `exit` close 7Sharp
