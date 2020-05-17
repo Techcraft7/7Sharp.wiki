@@ -61,6 +61,8 @@ sayHello("World!");
 
 ## Array Examples
 
+# THIS SYNTAX IS UNSUPPORTED! PLEASE SEE THE `Version 2.0` FOR DETAILS!
+
 Loop through array
 ```
 array = new int[] { 1, 3, 3, 7 };
