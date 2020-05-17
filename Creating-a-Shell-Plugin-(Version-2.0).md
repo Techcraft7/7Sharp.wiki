@@ -1,3 +1,3 @@
-# 2.0 is currently in development! This will not work!
+# 2.0 is currently in development! Expect bugs!
 
-Mark you plugin with: `[assembly:InternalsVisibleTo("7Sharp")]`
+Mark you plugin with:
