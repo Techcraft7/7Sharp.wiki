@@ -2,3 +2,9 @@
 
 ## Shell plugins
 See "Creating a Shell Plugin" to learn how
+
+## NEW Array Syntax
+
+> Old syntax is still supported for backwards compatibility but should not be used!
+
+### Because of the new syntax, arrays (using the NEW syntax) cannot be passed into a function directly, use the old syntax to do this
