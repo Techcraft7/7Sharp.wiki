@@ -17,4 +17,7 @@ array2 = matrix(2, array);
 array3 = matrix(3, new int[] {1, 2, 3});
 ```
 ### Incorrect
-``
+```
+array = matrix(2, [1, 2]);
+size = len(["a", "b", "c"]);
+```
