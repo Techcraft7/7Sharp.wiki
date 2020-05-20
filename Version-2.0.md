@@ -14,7 +14,7 @@ See "Creating a Shell Plugin" to learn how
 array = [1, 2];
 array2 = matrix(2, array);
 //OR
-array3 = matrix(3, new int[] {1, 2, 3});
+array3 = matrix(3, new int[] {1, 2, 3}); //looks ugly but works!
 ```
 ### Incorrect
 ```
