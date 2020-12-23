@@ -44,4 +44,4 @@ namespace ShellPluginTesting
 7. Compile
 8. Add the compiled DLL to the `plugins` folder created by 7Sharp
 9. Run 7Sharp and fix any errors
-10. Profit! (Not really 7Sharp is licensed under CC Attribution Non-Commercial)
+10. Done!
