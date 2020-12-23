@@ -47,7 +47,7 @@ Super easy! No types!
 
 Do complex math! (Thanks to CodingSeb.ExpressionEvaluator)!
 
-`myVar = PI * 123 / (1337 + Sin(42));`
+`myVar = PI * 123 / (1337 + sin(42));`
 
 ### Flow statements
 If/else/elseif
