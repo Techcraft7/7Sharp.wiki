@@ -1,7 +1,7 @@
 # 1.9
 
 ## New syntax
-- `import "<path to file.7slib OR some system lib.sys>"`
+- `import "<path to file[.7slib] OR some system lib.sys>"`
 
 ### System libraries
 
@@ -9,6 +9,7 @@
 
 - `nextInt(int, int);` next int within range
 - `nextDouble(double, double);` next double within range
+- `next()` random int
 - `seed(int);` set RNG seed
 
 ##### Example
