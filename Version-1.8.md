@@ -108,7 +108,9 @@ Outside: 1337
 
 See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor) for colors (works with numbers too!)
 
-Names should be ALL CAPS
+Names should be ALL_CAPS_WITH_WORDS_SEPERATED_BY_UNDERSCORES.
+
+Ex: DARK_BLUE
 
 - `fgColor(COLOR)`
 - `bgColor(COLOR)`
