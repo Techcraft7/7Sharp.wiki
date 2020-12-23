@@ -40,3 +40,4 @@ Output:
 ## New functions!
 - Trig functions (`sin(x)`, `cos(x)`, `tan(x)`, `asin(x)`, `acos(x)`, `atan(x)`, `atan2(x, y)`)
 - Degrees <--> Radians (`deg2rad(x)`, `rad2deg(x)`)
+- `resetColor()` reset console colors
