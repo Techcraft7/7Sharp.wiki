@@ -71,6 +71,18 @@ loop (10) {
    write(getLoopIndex());
 }
 ```
+###### Output
+```
+0
+1
+2
+3
+4
+6
+7
+8
+9
+```
 ##### Break
 
 ```
@@ -80,15 +92,26 @@ while (a < 10) {
         a = 1337;
         break;
    }
+   write(a);
    a++;
 }
+write("Outside: " + a);
+```
+##### Output
+```
+0
+1
+2
+Outside: 1337
 ```
 ### COLORS!
 
-See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=netframework-4.8) for colors (works with numbers too!)
+See [ConsoleColor](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor) for colors (works with numbers too!)
 
-- `fgColor(Color)`
-- `bgColor(Color)`
+Names should be ALL CAPS
+
+- `fgColor(COLOR)`
+- `bgColor(COLOR)`
 
 #### Example to view every color option!
 
@@ -124,3 +147,4 @@ It looks like:
 - `save <path>` save code in editor to `<path>`
 - `clear` clear the screen
 - `exit` close 7Sharp
+- `help` show help text (shows this list)
