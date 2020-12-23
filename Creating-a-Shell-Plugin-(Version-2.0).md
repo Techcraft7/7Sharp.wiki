@@ -44,4 +44,4 @@ namespace ShellPluginTesting
 7. Compile
 8. Add the compiled DLL to the `plugins` folder created by 7Sharp
 9. Run 7Sharp and fix any errors
-10. Done!
+10. No more errors? Type `help` to see your shiny new commands!
