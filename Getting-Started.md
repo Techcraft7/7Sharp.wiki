@@ -52,7 +52,7 @@ while (condition) {
 }
 ```
 ### If statements
-
+```
 // just an if
 if (a) {
     // will run if a is true
