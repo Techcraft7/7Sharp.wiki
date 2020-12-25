@@ -192,7 +192,7 @@ function name(arguments, seperated, by, commas, this, is, optional, though) {
 }
 ```
 
-#### `return`
+#### Outputting data from functions
 
 If you want your function to exit early or output a value (e.g. to put in a variable), then you use `return`.
 
