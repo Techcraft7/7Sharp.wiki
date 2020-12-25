@@ -12,7 +12,7 @@ write("hey!");
 ```
 ### Functions
 
-```
+```js
 function sayHello(name) {
     write("Hello, " + name + "!");
 }
