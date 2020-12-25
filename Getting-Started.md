@@ -129,12 +129,15 @@ Syntax: `import "name";`
   - `writeraw(text)` - output `text`, NO NEW LINE!
   - `getLoopIndex(n = 0)` - get the index of the current `loop(n) {}` loop
   - `sin(x)` `cos(x)` `tan(x)` `asin(x)` `acos(x)` `atan(x)` `atan2(x, y)` - standard trig functions, all are in radians.
+  - `sqrt(x)` - return the square root of `x`
+  - `pow(x, n)` - return `x` to the power of `n`
   - `deg2rad(degrees)` `rad2deg(radians)` - Degrees <--> Radians conversion
   - `sleep(ms)` - wait for `ms` miliseconds
   - `len(arrayOrString)` - get the length of `arrayOrString`
   - `chars(string)` - get an array of the characters of `string`
   - `arrayAdd(array, value)` - add `value` to the end of `array`
   - `arrayRemove(array, index)` - remove the value in `array` at `index`
+  - `toString(obj)` - convert `obj` to a string. If given an array, it will return `"Array [contents, go, here]"`
   - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console.
     - Ex: `fgColor(YELLOW); write("Hello!");` will print `Hello!` in yellow
     - Note: both functions will accept numbers 0 to 15 as input as well!
@@ -172,6 +175,34 @@ Syntax: `import "name";`
   - `writeText(stream, text, encoding = "utf8")` - write `text` to stream using encoding `encoding`, default encoding is `utf8`.
   - `writeLine(stream, text, encoding = "utf8")` - write `text` to stream, followed by a new line using encoding `encoding`, default encoding is `utf8`.
 
+#### 
+
 ### Custom functions
 
+To define a function, do the following:
+
+```
+function name(arguments, seperated, by, commas, this, is, optional, though) {
+    // code
+}
+```
+
+#### `return`
+
+If you want your function to exit early or output a value (e.g. to put in a variable), then you use `return`.
+
+To exit the function early, just do `return;`
+
+To return a value, use `return value;`
+
+##### Ex: sum function
+
+```
+function sum(a, b) {
+    return a + b;
+}
+
+x = sum(2, 2);
+write(x); // Should output "4"
+```
 
