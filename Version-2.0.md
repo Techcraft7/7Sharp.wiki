@@ -24,7 +24,7 @@ See the "Creating a Shell Plugin" page to learn more!
 ### Warning: `len([1,2,3])` will not work, due to the inability to customize the expression evaluator for custom array syntax
 ### In other words, arrays cannot be directly used in functions, you must set a variable first!
 #### Example!
-```
+```c
 array = [1,2,3];
 loop (len(array)) {
     write(array[getLoopIndex()]);
