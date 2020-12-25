@@ -138,11 +138,21 @@ Syntax: `import "name";`
   - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console
     - Valid colors:
     - BLACK
-    - 
-    - 
-    - 
-    - 
-    - 
+    - BLUE
+    - CYAN
+    - DARK_BLUE
+    - DARK_CYAN
+    - DARK_GRAY
+    - DARK_GREEN
+    - DARK_MAGENTA
+    - DARK_RED
+    - DARK_YELLOW
+    - GRAY
+    - GREEN
+    - MAGENTA
+    - RED
+    - WHITE
+    - YELLOW
   - `resetColor()` - reset the colors of the console
 - `random.sys`
   - `nextInt(min, max)` - get a random integer between `min` and `max`
