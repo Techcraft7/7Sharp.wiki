@@ -18,7 +18,7 @@
 
 Example:
 
-`write(“Hi!”);`
+`write("Hi!");`
 
 ### Defining variables
 
@@ -29,7 +29,7 @@ Examples
 ```
 x = 2 + 2;
 name = read();
-y = “x is “ + x;
+y = "x is " + x;
 z = name;
 w = 42 * 1337;
 c = 3 / 2;
