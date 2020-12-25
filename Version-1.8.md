@@ -5,7 +5,7 @@ The whole program was rewritten, all of the syntax was changed.
 ## NEW SYNTAX
 
 ### Semicolons!
-```
+```c
              |
              V
 write("hey!");
@@ -27,7 +27,7 @@ sayHello("7Sharp");
 
 #### Loop loop
 
-```
+```c
 loop (<number>) {
     //do something <number> times
 }
@@ -35,7 +35,7 @@ loop (<number>) {
 
 #### While loop
 
-```
+```c
 while (<condition>) {
     //do something while <condition> is true
 }
@@ -51,7 +51,7 @@ Do complex math! (Thanks to CodingSeb.ExpressionEvaluator)!
 
 ### Flow statements
 If/else/elseif
-```
+```c
 if (1 + myvar == 2) {
     //do something
 } else if (2 + 2 == myvar) {
@@ -63,7 +63,7 @@ if (1 + myvar == 2) {
 #### Break/Continue
 
 ##### Continue
-```
+```c
 loop (10) {
    if (getLoopIndex() == 5) {
         continue;
@@ -85,7 +85,7 @@ loop (10) {
 ```
 ##### Break
 
-```
+```c
 a = 0;
 while (a < 10) {
    if (a == 3) {
@@ -117,7 +117,7 @@ Ex: DARK_BLUE
 
 #### Example to view every color option!
 
-```
+```c
 loop (16) {
     bgColor(getLoopIndex());
     loop (16) {
