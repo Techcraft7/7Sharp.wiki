@@ -6,7 +6,7 @@
 4. Create command classes that are children of `7Sharp.Plugins.ShellCommand`
 5. Implement ALL methods
 6. Your code should look like this:
-```
+```c#
 using _7Sharp.Plugins;
 using System;
 using System.Collections.Generic;
