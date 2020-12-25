@@ -20,6 +20,8 @@ Example:
 
 `write("Hi!");`
 
+***
+
 ### Defining variables
 
 `name = value;`
@@ -35,6 +37,8 @@ w = 42 * 1337;
 c = 3 / 2;
 modulusTest = c % 2;
 ```
+
+***
 
 ### Loops
 
@@ -97,6 +101,8 @@ Output:
 */
 ```
 
+***
+
 ### If statements
 ```
 // just an if
@@ -120,6 +126,9 @@ else {
   // this is optional, but this will run if none of the other if else’s above run
 }
 ```
+
+***
+
 ### Imports
 
 To include libraries, you use the import statement.
@@ -129,41 +138,42 @@ Syntax: `import "name";`
 `name` will point to either file (if no extension is provided it will assume `.7slib`), or a system library.
 
 #### System functions reference
-- Default, no import required
-  - `write(text)` - output `text` followed by a new line
-  - `writeraw(text)` - output `text`, NO NEW LINE!
-  - `getLoopIndex(n = 0)` - get the index of the current `loop(n) {}` loop
-  - `sin(x)` `cos(x)` `tan(x)` `asin(x)` `acos(x)` `atan(x)` `atan2(x, y)` - standard trig functions, all are in radians.
-  - `sqrt(x)` - return the square root of `x`
-  - `pow(x, n)` - return `x` to the power of `n`
-  - `deg2rad(degrees)` `rad2deg(radians)` - Degrees <--> Radians conversion
-  - `sleep(ms)` - wait for `ms` miliseconds
-  - `len(arrayOrString)` - get the length of `arrayOrString`
-  - `chars(string)` - get an array of the characters of `string`
-  - `arrayAdd(array, value)` - add `value` to the end of `array`
-  - `arrayRemove(array, index)` - remove the value in `array` at `index`
-  - `toString(obj)` - convert `obj` to a string. If given an array, it will return `"Array [contents, go, here]"`
-  - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console.
-    - Ex: `fgColor(YELLOW); write("Hello!");` will print `Hello!` in yellow
-    - Note: both functions will accept numbers 0 to 15 as input as well!
-    - Color list:
-    - BLACK
-    - BLUE
-    - CYAN
-    - DARK_BLUE
-    - DARK_CYAN
-    - DARK_GRAY
-    - DARK_GREEN
-    - DARK_MAGENTA
-    - DARK_RED
-    - DARK_YELLOW
-    - GRAY
-    - GREEN
-    - MAGENTA
-    - RED
-    - WHITE
-    - YELLOW
+##### Default, no import required
+- `write(text)` - output `text` followed by a new line
+- `writeraw(text)` - output `text`, NO NEW LINE!
+- `getLoopIndex(n = 0)` - get the index of the current `loop(n) {}` loop
+- `sin(x)` `cos(x)` `tan(x)` `asin(x)` `acos(x)` `atan(x)` `atan2(x, y)` - standard trig functions, all are in radians.
+- `sqrt(x)` - return the square root of `x`
+- `pow(x, n)` - return `x` to the power of `n`
+- `deg2rad(degrees)` `rad2deg(radians)` - Degrees <--> Radians conversion
+- `sleep(ms)` - wait for `ms` miliseconds
+- `len(arrayOrString)` - get the length of `arrayOrString`
+- `chars(string)` - get an array of the characters of `string`
+- `arrayAdd(array, value)` - add `value` to the end of `array`
+- `arrayRemove(array, index)` - remove the value in `array` at `index`
+- `toString(obj)` - convert `obj` to a string. If given an array, it will return `"Array [contents, go, here]"`
+- `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console.
+  - Ex: `fgColor(YELLOW); write("Hello!");` will print `Hello!` in yellow
+  - Note: both functions will accept numbers 0 to 15 as input as well!
+  - Color list:
+  - BLACK
+  - BLUE
+  - CYAN
+  - DARK_BLUE
+  - DARK_CYAN
+  - DARK_GRAY
+  - DARK_GREEN
+  - DARK_MAGENTA
+  - DARK_RED
+  - DARK_YELLOW
+  - GRAY
+  - GREEN
+  - MAGENTA
+  - RED
+  - WHITE
+  - YELLOW
   - `resetColor()` - reset the colors of the console
+##### Imports required
 - `random.sys`
   - `nextInt(min, max)` - get a random integer between `min` and `max`
   - `nextDouble(min, max)` - get a random double (64-bit floating point) between `min` and `max`
@@ -180,11 +190,30 @@ Syntax: `import "name";`
   - `writeText(stream, text, encoding = "utf8")` - write `text` to stream using encoding `encoding`, default encoding is `utf8`.
   - `writeLine(stream, text, encoding = "utf8")` - write `text` to stream, followed by a new line using encoding `encoding`, default encoding is `utf8`.
 
-#### 
+***
+
+#### Custom libraries
+
+7Sharp has the ability for users to create and use community created libraries, all within 7Sharp itself.
+
+##### Usage
+
+To import a custom library, do `import "custom library";`
+> 7Sharp will search for a file called `custom library.7slib`
+> If found it will import all of its functions!
+After that, you can use any function in that library!
+
+##### Creation
+
+To make a custom library, do the following:
+1. Put your code into the editor (type `edit` in the shell).
+2. Type `export "file path"` into the shell. Now you should have a 7slib file at that path! (It's a zip file, so you can open it by changing the extension to `.zip`)
+
+***
 
 ### Custom functions
 
-To define a function, do the following:
+To define a custom function, do the following:
 
 ```
 function name(arguments, seperated, by, commas, this, is, optional, though) {
