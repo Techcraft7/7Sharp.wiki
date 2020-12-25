@@ -51,6 +51,47 @@ while (condition) {
     // this code will run while condition is true
 }
 ```
+#### `break;` and `continue;`
+
+`break;` - exit the current loop
+
+Example:
+
+```
+loop (5) {
+    i = getLoopIndex();
+    if (i == 3) {
+        break;
+    }
+    write(i);
+}
+/*
+Output:
+0
+1
+2
+*/
+```
+
+`continue;` - skip the rest of the code in the current loop, and start the next iteration of the loop
+
+```
+loop (5) {
+    i = getLoopIndex();
+    if (i == 2) {
+        continue;
+    }
+    write(i);
+}
+/*
+Output:
+0
+1
+3
+4
+*/
+```
+
 ### If statements
 ```
 // just an if
@@ -98,4 +139,7 @@ Syntax: `import "name";`
   - `writeByte(stream, value)` - write the byte `value` to `stream`
   - `writeText(stream, text, encoding = "utf8")` - write `text` to stream using encoding `encoding`, default encoding is `utf8`.
   - `writeLine(stream, text, encoding = "utf8")` - write `text` to stream, followed by a new line using encoding `encoding`, default encoding is `utf8`.
+
+### Custom functions
+
 
