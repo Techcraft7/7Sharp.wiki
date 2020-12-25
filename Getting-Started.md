@@ -39,10 +39,15 @@ modulusTest = c % 2;
 ### Loops
 
 #### loop Loop
+
+The `loop` loop runs code a specified number of times.
+
 ```
 loop (n) {
     // code to be run n times
-    // the function getLoopIndex() will get the current index of the current loop loop. Think about it as the i variable in C’s for loop
+    // the function getLoopIndex() will get the current index of the current loop loop.
+    // Think about it as the "i" variable in C’s for loop.
+    // It starts at 0, and then is incremented after each run of the loop
 }
 ```
 #### While loop
