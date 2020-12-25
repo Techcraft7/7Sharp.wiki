@@ -135,8 +135,10 @@ Syntax: `import "name";`
   - `chars(string)` - get an array of the characters of `string`
   - `arrayAdd(array, value)` - add `value` to the end of `array`
   - `arrayRemove(array, index)` - remove the value in `array` at `index`
-  - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console
-    - Valid colors:
+  - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console.
+    - Ex: `fgColor(YELLOW); write("Hello!");` will print `Hello!` in yellow
+    - Note: both functions will accept numbers 0 to 15 as input as well!
+    - Color list:
     - BLACK
     - BLUE
     - CYAN
