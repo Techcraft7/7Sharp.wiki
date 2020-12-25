@@ -74,3 +74,28 @@ else {
   // this is optional, but this will run if none of the other if else’s above run
 }
 ```
+### Imports
+
+To include libraries, you use the import statement.
+
+Syntax: `import "name";`
+
+`name` will point to either file (if no extension is provided it will assume `.7slib`), or a system library.
+
+#### System library reference
+- `random.sys`
+  - `nextInt(min, max)` - get a random integer between `min` and `max`
+  - `nextDouble(min, max)` - get a random double (64-bit floating point) between `min` and `max`
+  - `next()` - get a random 32-bit integer
+  - `setSeed(seed)` - set RNG seed to `seed`
+- `io.sys`
+  - `readFile(path)` - get a read stream to file at `path`
+  - `writeFile(path)` - get a write stream to file at `path`
+  - `close(stream)` - close `stream`, use this to clean up resources used by stream. Not calling this could cause a memory leak.
+  - `readByte(stream)` - read a byte from `stream`
+  - `readLine(stream, encoding = "utf8")` - read a line of text from `stream` using encoding `encoding`, default encoding is `utf8`. Supported encodings: `ascii`, `utf8`
+  - `readText(stream, count, encoding = "utf8")` - read `count` characters from `stream` using encoding `encoding`, default encoding is `utf8`.
+  - `writeByte(stream, value)` - write the byte `value` to `stream`
+  - `writeText(stream, text, encoding = "utf8")` - write `text` to stream using encoding `encoding`, default encoding is `utf8`.
+  - `writeLine(stream, text, encoding = "utf8")` - write `text` to stream, followed by a new line using encoding `encoding`, default encoding is `utf8`.
+
