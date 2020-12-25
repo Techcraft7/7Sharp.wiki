@@ -123,7 +123,27 @@ Syntax: `import "name";`
 
 `name` will point to either file (if no extension is provided it will assume `.7slib`), or a system library.
 
-#### System library reference
+#### System functions reference
+- Default, no import required
+  - `write(text)` - output `text` followed by a new line
+  - `writeraw(text)` - output `text`, NO NEW LINE!
+  - `getLoopIndex(n = 0)` - get the index of the current `loop(n) {}` loop
+  - `sin(x)` `cos(x)` `tan(x)` `asin(x)` `acos(x)` `atan(x)` `atan2(x, y)` - standard trig functions, all are in radians.
+  - `deg2rad(degrees)` `rad2deg(radians)` - Degrees <--> Radians conversion
+  - `sleep(ms)` - wait for `ms` miliseconds
+  - `len(arrayOrString)` - get the length of `arrayOrString`
+  - `chars(string)` - get an array of the characters of `string`
+  - `arrayAdd(array, value)` - add `value` to the end of `array`
+  - `arrayRemove(array, index)` - remove the value in `array` at `index`
+  - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console
+    - Valid colors:
+    - BLACK
+    - 
+    - 
+    - 
+    - 
+    - 
+  - `resetColor()` - reset the colors of the console
 - `random.sys`
   - `nextInt(min, max)` - get a random integer between `min` and `max`
   - `nextDouble(min, max)` - get a random double (64-bit floating point) between `min` and `max`
