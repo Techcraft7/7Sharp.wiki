@@ -211,7 +211,7 @@ x = sum(2, 2);
 write(x); // Should output "4"
 ```
 ##### Ex: exit function early
-
+```
 function doStuff(x) {
     write("Doing stuff!");
     if (x == 3) {
@@ -222,3 +222,4 @@ function doStuff(x) {
 
 doStuff(5); // Outputs "Doing stuff!" and "x is not 3! x is: 5"
 doStuff(3); // Outputs "Doing stuff!"
+```
