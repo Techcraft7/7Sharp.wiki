@@ -28,7 +28,7 @@ Example:
 
 Examples
 
-```
+```c
 x = 2 + 2;
 name = read();
 y = "x is " + x;
@@ -46,7 +46,7 @@ modulusTest = c % 2;
 
 The `loop` loop runs code a specified number of times.
 
-```
+```c
 loop (n) {
     // code to be run n times
     // the function getLoopIndex() will get the current index of the current loop loop.
@@ -55,7 +55,7 @@ loop (n) {
 }
 ```
 #### While loop
-```
+```c
 while (condition) {
     // this code will run while condition is true
 }
@@ -66,7 +66,7 @@ while (condition) {
 
 Example:
 
-```
+```c
 loop (5) {
     i = getLoopIndex();
     if (i == 3) {
@@ -84,7 +84,7 @@ Output:
 
 `continue;` - skip the rest of the code in the current loop, and start the next iteration of the loop
 
-```
+```c
 loop (5) {
     i = getLoopIndex();
     if (i == 2) {
@@ -104,7 +104,7 @@ Output:
 ***
 
 ### If statements
-```
+```c
 // just an if
 if (a) {
     // will run if a is true
@@ -215,7 +215,7 @@ To make a custom library, do the following:
 
 To define a custom function, do the following:
 
-```
+```js
 function name(arguments, seperated, by, commas, this, is, optional, though) {
     // code
 }
@@ -231,7 +231,7 @@ To return a value, use `return value;`
 
 ##### Ex: sum function
 
-```
+```js
 function sum(a, b) {
     return a + b;
 }
@@ -240,7 +240,7 @@ x = sum(2, 2);
 write(x); // Should output "4"
 ```
 ##### Ex: exit function early
-```
+```js
 function doStuff(x) {
     write("Doing stuff!");
     if (x == 3) {
