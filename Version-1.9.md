@@ -14,7 +14,7 @@
 
 ##### Example
 
-```
+```c
 import "random.sys";
 
 loop (10) {
@@ -36,7 +36,7 @@ loop (10) {
 
 ##### Example
 
-```
+```c
 import "io.sys";
 
 stream = writeFile("test.txt");
@@ -54,15 +54,13 @@ write(readText(stream, 6)); // Read 6 characters
 write(readLine(stream, "ascii")); // Read from stream until \n or the end of the stream. Interpret the bytes from the stream as ASCII (defaults to UTF8)
 
 close(stream);
-
-/*
+```
 Should output:
-42
+```42
 Hello!
 Test :)
 
 test.txt should contain "*Hello!Test :)" with a blank line after it
-*/
 ```
 
 
