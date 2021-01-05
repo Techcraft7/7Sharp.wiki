@@ -53,11 +53,11 @@ loop (n) {
     // Think about it as the "i" variable in C’s for loop.
     // It starts at 0, and then is incremented after each run of the loop
 }
+`````
 ##### `getLoopIndex(n = 0)`
 
 `getLoopIndex` is used to get the index of a `loop` loop. When given no argument, it will get the index of the current `loop` loop. If 1 is passed in, it will get the index of the `loop` loop outside of the current `loop` loop. If 2 is passed in it will get the index of the `loop` loop outside of the `loop` loop outside of the current `loop` loop, and so on. Passing in a double will cause an error, same thing with neagive values.
 
-```
 #### While loop
 ```c
 while (condition) {
