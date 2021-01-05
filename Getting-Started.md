@@ -152,6 +152,8 @@ Syntax: `import "name";`
 - `arrayAdd(array, value)` - add `value` to the end of `array`
 - `arrayRemove(array, index)` - remove the value in `array` at `index`
 - `toString(obj)` - convert `obj` to a string. If given an array, it will return `"Array [contents, go, here]"`
+- `double(obj)` - convert `obj` to a double
+- `int(obj)` - convert `obj` to an int
 - `fgColor(color)` and `bgColor(color)` - change the foreground (text) color and background color of the console.
   - Ex: `fgColor(YELLOW); write("Hello!");` will print `Hello!` in yellow
   - Note: both functions will accept numbers 0 to 15 as input as well!
@@ -172,7 +174,7 @@ Syntax: `import "name";`
   - RED
   - WHITE
   - YELLOW
-  - `resetColor()` - reset the colors of the console
+- `resetColor()` - reset the colors of the console
 ##### Imports required
 - `random.sys`
   - `nextInt(min, max)` - get a random integer between `min` and `max`
