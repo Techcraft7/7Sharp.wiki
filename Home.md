@@ -5,3 +5,4 @@ Welcome to the 7Sharp wiki!
 - Syntax
 - Examples
 - And more!
+- Change logs
