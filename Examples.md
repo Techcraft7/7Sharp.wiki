@@ -40,7 +40,7 @@ loop (50) {
 }
 ```
 
-## Print text of every color combination
+## Print grid of every color combination
 
 ```c
 loop (16) {
