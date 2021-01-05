@@ -43,7 +43,7 @@ loop(5) {
 
 ## Fibonacci
 
-```
+```c
 a = double(0);
 b = double(1);
 c = double(0);
