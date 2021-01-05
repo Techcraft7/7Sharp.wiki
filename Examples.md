@@ -49,7 +49,7 @@ loop (16) {
         writeraw("X");
         fgColor(getLoopIndex());
     }
-	write("");
+    write("");
 }
 resetColor();
 ```
