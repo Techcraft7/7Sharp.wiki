@@ -8,6 +8,21 @@ Here are some examples of 7Sharp code to help people learn the language!
 write("Hello, World!");
 ```
 
+## Say hello to user (with variable)
+
+```c
+writeraw("Enter name: ");
+name = read();
+write("Hello, " + name + "!");
+```
+
+## Say hello to user (no variable)
+
+```c
+writeraw("Enter name: ");
+write("Hello, " + read() + "!");
+```
+
 ## Count from 1 to 10
 
 ```c
