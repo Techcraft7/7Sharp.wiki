@@ -68,3 +68,4 @@ loop (16) {
 }
 resetColor();
 ```
+![Output of program ^](https://i.imgur.com/rP2ilVF.png)
