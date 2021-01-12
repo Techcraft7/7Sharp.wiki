@@ -8,11 +8,6 @@
 6. Your code should look like this:
 ```c#
 using _7Sharp.Plugins;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace ShellPluginTesting
 {
